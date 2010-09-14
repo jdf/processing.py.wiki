@@ -1,0 +1,11 @@
+If you're an Eclipse developer, or have a lot of free time and wish to become one, here's a small Eclipse plugin project for you. I'd love to be able to right-click on a .py file in Eclipse and have it run as a processing.py sketch.
+
+!http://github.com/jdf/processing.py/raw/master/mockups/prefs.png!
+
+The plugin would need to know where processing.py is installed.
+
+!http://github.com/jdf/processing.py/raw/master/mockups/runas.png!
+
+It would then fire up a Java process with a classpath containing the processing-py.jar file, running the class jycessing.Runner, with the path of the selected .py file as its argument. Standard out and standard error should should go to a console.
+
+If you'd like to tackle such a project, please let me know, and I'll post a message here saying that you're working on it.
