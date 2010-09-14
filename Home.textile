@@ -1,1 +1,3 @@
-Welcome to the processing.py wiki!
+h1. Known Issues
+
+There's a conflict between keywords shared between Processing and Python (map, filter, set, str, and perhaps others). This is a serious problem, and will be fixed very soon. See "bug #1":http://github.com/jdf/processing.py/issues#issue/1
