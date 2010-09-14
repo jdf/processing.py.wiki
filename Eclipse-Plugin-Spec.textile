@@ -1,3 +1,5 @@
+h2. Note: "Chris Lonnen":http://chrislonnen.com/ is working on this. Please coordinate with him or me before picking up this project!
+
 If you're an Eclipse developer, or have a lot of free time and wish to become one, here's a small Eclipse plugin project for you. I'd love to be able to right-click on a .py file in Eclipse and have it run as a processing.py sketch.
 
 !http://github.com/jdf/processing.py/raw/master/misc/mockups/runas.png("Run As" menu mockup)!
