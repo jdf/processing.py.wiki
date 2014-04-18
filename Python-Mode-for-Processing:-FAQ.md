@@ -2,6 +2,8 @@
 
 No. Processing's Python Mode is implemented in Java, and relies on the Jython project's implementation of the Python programming language. You *can* use any "pure Python" module, meaning any Python module that has no "native code" component. Just copy the module (individual `.py` files or a directory tree of `.py` files) into your sketch directory, and `import` it as usual.
 
+The Python standard library is included.
+
 ### Can I use all of the existing third-party libraries for Processing?
 
 Yes, or at least almost all of them. Python Mode introduces the `add_library('library_name')` function, which puts the named library on your sketch's class path, and imports its class names into your sketch. For example, to use the PeasyCam camera-control library:
@@ -29,6 +31,10 @@ def draw():
 Some libraries--those that depend on certain functions being defined in your sketch--will not work. As we become aware of those, we will try to work with the authors of those libraries to make the design compatible with Python Mode, or at least to provide workarounds.
 
 Known not to work: Fisica.
+
+### What version of Python is supported?
+
+Python Mode is source-compatible with Python 2.7.3.
 
 ### How do I use Python Mode for Processing?
 
