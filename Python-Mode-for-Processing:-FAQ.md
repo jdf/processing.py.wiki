@@ -26,6 +26,10 @@ def draw():
     popMatrix()
 ```
 
+Some libraries--those that depend on certain functions being defined in your sketch--will not work. As we become aware of those, we will try to work with the authors of those libraries to make the design compatible with Python Mode, or at least to provide workarounds.
+
+Known not to work: Fisica.
+
 ### How do I use Python Mode for Processing?
 
 First, install version 2.1.2 or better of the [Processing Development Environment](http://processing.org). Then, install the mode as pictured below:
