@@ -36,6 +36,12 @@ Known not to work: Fisica.
 
 Python Mode is source-compatible with Python 2.7.3.
 
+### Where are the examples and documentation?
+
+We intend to have an extensive example portfolio finished in time for the academic year beginning in the fall of 2014. There are already a few examples from the standard Processing mode ported to Python, and more will appear over time.
+
+We intend, also, to port the reference documentation into Python syntax. However, in the meantime, you may refer to the standard Processing documentation, and remove the semicolons!
+
 ### How do I use Python Mode for Processing?
 
 First, install version 2.1.2 or better of the [Processing Development Environment](http://processing.org). Then, install the mode as pictured below:
