@@ -6,7 +6,7 @@ No. Processing's Python Mode is implemented in Java, and relies on the Jython pr
 
 Yes, or at least almost all of them. Python Mode introduces the `add_library('library_name')` function, which puts the named library on your sketch's class path, and imports its class names into your sketch. For example, to use the PeasyCam camera-control library:
 
-`add_library('peasycam')
+```add_library('peasycam')
 
 def setup():
     size(600, 600, P3D)
@@ -23,7 +23,7 @@ def draw():
     fill(100, 255, 100)
     box(8)
     popMatrix()
-`
+```
 
 ### How do I use Python Mode for Processing?
 
