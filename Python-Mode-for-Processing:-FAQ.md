@@ -30,8 +30,6 @@ def draw():
 
 Some libraries--those that depend on certain functions being defined in your sketch--will not work. As we become aware of those, we will try to work with the authors of those libraries to make the design compatible with Python Mode, or at least to provide workarounds.
 
-Known not to work: Fisica.
-
 ### What version of Python is supported?
 
 Python Mode is source-compatible with Python 2.7.3.
