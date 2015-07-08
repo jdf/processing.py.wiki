@@ -1,2 +1,57 @@
 Python mode is "fast enough" for most purposes, but is dog slow if you're doing your own rasterization or other tasks that involve nested loops. That's because the Jython virtual machine is simply way slower than native Java bytecode, and there's not much to be done about that. Jython was not designed to be used for speed.
 
+If you'd like to use Python Mode, but find that some critical path in your sketch is too slow, you can implement parts of your code in "native" Java, and call your Java code from within your Processing sketch. Here's a quick example.
+
+I did this on a Mac; linux will be very similar, and Windows... I don't know.
+
+```sh
+$ mkdir native_demo
+$ mkdir -p com/example
+$ cat >> com/example/Example.java
+package com.example;
+
+import processing.core.PApplet;
+
+public class Example {
+  private final PApplet p;
+
+  public Example(final PApplet p) {
+    this.p = p;
+  }
+
+  public void draw() {
+    p.loadPixels();
+    for (int y = 0, h = p.height; y < h; y++) {
+      final double dy = Math.abs(y - h / 2);
+      final int rowOffset = y * p.width;
+      for (int x = 0, w = p.width; x < w; x++) {
+        final double dx = Math.abs(x - w / 2);
+        final double d = Math.sqrt(dx * dx + dy * dy);
+        if (Math.random() * 100 < d) {
+          p.pixels[rowOffset + x] = 0xFFFFFFFF;
+        } else {
+          p.pixels[rowOffset + x] = 0x00000000;
+        }
+      }
+    }
+    p.updatePixels();
+  }
+}
+^D
+$ java -cp ~/Processing.app/Contents/Java/core.jar com/example/Example.java
+$ jar cvf /tmp/example.jar com/
+```
+
+Now, in Python Mode, do `Sketch > Add File...`, and select the jar file you created. Then here's the sketch that uses the Java code you wrote:
+
+```python
+from com.example import Example
+
+def setup():
+    size(500, 500)
+    global e
+    e = Example(this)
+
+def draw():
+    e.draw()
+```
