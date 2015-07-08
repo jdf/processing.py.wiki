@@ -1,1 +1,1 @@
-[[FAQ for Python Mode for Processing|modefaq]]
+.
