@@ -38,7 +38,7 @@ public class Example {
   }
 }
 ^D
-$ java -cp ~/Processing.app/Contents/Java/core.jar com/example/Example.java
+$ javac -cp ~/Processing.app/Contents/Java/core.jar com/example/Example.java
 $ jar cvf /tmp/example.jar com/
 ```
 
