@@ -2,7 +2,7 @@ Python mode is "fast enough" for most purposes, but is dog slow if you're doing 
 
 If you'd like to use Python Mode, but find that some critical path in your sketch is too slow, you can implement parts of your code in "native" Java, and call your Java code from within your Processing sketch. Here's a quick example.
 
-I did this on a Mac; linux will be very similar, and Windows... I don't know.
+I did this on a Mac; linux will be very similar, and Windows... I don't know. You'll need a Java SDK, and you'll need to know where the processing `core.jar` file can be found, at least for this example.
 
 ```sh
 $ mkdir native_demo
@@ -38,7 +38,7 @@ public class Example {
   }
 }
 ^D
-$ javac -cp ~/Processing.app/Contents/Java/core.jar com/example/Example.java
+$ javac -source 1.7 -target 1.7 -cp ~/Processing.app/Contents/Java/core.jar com/example/Example.java
 $ jar cvf /tmp/example.jar com/
 ```
 
