@@ -19,7 +19,7 @@ public class Example {
     this.p = p;
   }
 
-  public void draw() {
+  public void smear(long radius) {
     p.loadPixels();
     for (int y = 0, h = p.height; y < h; y++) {
       final double dy = Math.abs(y - h / 2);
@@ -27,7 +27,7 @@ public class Example {
       for (int x = 0, w = p.width; x < w; x++) {
         final double dx = Math.abs(x - w / 2);
         final double d = Math.sqrt(dx * dx + dy * dy);
-        if (Math.random() * 100 < d) {
+        if (Math.random() * radius < d) {
           p.pixels[rowOffset + x] = 0xFFFFFFFF;
         } else {
           p.pixels[rowOffset + x] = 0x00000000;
