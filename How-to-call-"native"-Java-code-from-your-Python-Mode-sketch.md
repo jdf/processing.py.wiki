@@ -6,6 +6,7 @@ I did this on a Mac; linux will be very similar, and Windows... I don't know. Yo
 
 ```sh
 $ mkdir native_demo
+$ cd native_demo
 $ mkdir -p com/example
 $ cat >> com/example/Example.java
 package com.example;
