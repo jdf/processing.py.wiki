@@ -49,9 +49,15 @@ from com.example import Example
 
 def setup():
     size(500, 500)
+    stroke(0xFFFF3355)
+    strokeWeight(2)
     global e
     e = Example(this)
 
 def draw():
-    e.draw()
+    r = long(noise(millis() / 1000.0) * 300)
+    # Do some drawing with the native Java routine...
+    e.smear(r)
+    # Then do some in Python.
+    line(250, 250, 250 + r, 250)
 ```
